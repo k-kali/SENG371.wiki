@@ -1,1 +1,1 @@
-[seng 371 A1 RFP.pdf](https://github.com/k-kali/SENG371/files/10770858/seng.371.A1.RFP.pdf)
+[RFP.pdf](https://github.com/k-kali/SENG371/files/10770858/seng.371.A1.RFP.pdf)
