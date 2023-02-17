@@ -1,4 +1,4 @@
-Welcome to the Group 11's project Wiki!
+###Welcome to the Group 11's project Wiki!###
 
 Here we will document our application, client/developer documents, and architectural diagrams!
 
