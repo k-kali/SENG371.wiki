@@ -1,0 +1,3 @@
+# What is Docker?
+
+Docker is an open-source platform for building, shipping, and running distributed applications. It is designed to make it easier to create and deploy applications using containers, which are self-contained units of software that contain all the necessary things to run the software. The main advantage of docker is the consistent environment created by running the docker container. This means that as long as the system has docker installed, the container will theoredically run, regardless of additional libraries installed on the host system. 
