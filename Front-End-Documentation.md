@@ -1,5 +1,3 @@
-## Front end Documentation ##
-
 We plan to use javascript/React to develop our application. This was chosen because there is a lot of resources online to aid our development.
 
 <img width="1126" alt="Screenshot 2023-02-17 at 11 55 26 AM" src="https://user-images.githubusercontent.com/48161305/219779159-61e9a41e-94be-4765-a561-10fbfaff15bf.png">
