@@ -10,4 +10,6 @@ To facilitate our CI CD pipeline we are going to use the node package manager to
 
 # Github Actions
 
-To actually run our CI/CD pipeline, we will be using github actions. Github actions allow our project to utilize free compute space to build, and push our application to DockerHub; a container repository. This will allow us to quicky, and effectively deploy our application to container-based orchestration systems such as Kubernetes, Openshift, or Nomad. As seen below, is our current pipeline, and the steps that occur at each step of the process. ![Github Action Pipeline](https://cdn.discordapp.com/attachments/1062802343797735495/1081343914327408720/image.png) 
+To actually run our CI/CD pipeline, we will be using github actions. Github actions allow our project to utilize free compute space to build, and push our application to DockerHub; a container repository. This will allow us to quicky, and effectively deploy our application to container-based orchestration systems such as Kubernetes, Openshift, or Nomad. As seen below, is our current pipeline, and the steps that occur at each step of the process. 
+
+![Github Action Pipeline](https://cdn.discordapp.com/attachments/1062802343797735495/1081343914327408720/image.png) 
