@@ -6,7 +6,7 @@ We are using Docker in our CI CD pipeline to package and run our application.
 
 # NPM
 
-To facilitate our CI CD pipeline we are going to use the node package manager to maintain our list of dependencies. We will also be using it to easily run unit tests on our modules, starting, stopping and building our application.
+To facilitate our CI CD pipeline we are going to use the node package manager to maintain our list of dependencies. This allows us to easily add, or remove packages as needed.
 
 # Github Actions
 
