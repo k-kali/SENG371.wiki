@@ -10,6 +10,8 @@ To facilitate our CI CD pipeline we are going to use the node package manager to
 
 We are using NPM in our CI CD pipeline to manage our packages, and run tests on our application.
 
+Unit tests are beginning to be implemented for different components being developed in react. The react-test library is used to test our front end components. Files have been added called [component-name].test.js, to ensure that components are being displayed and rendered as expected. 
+
 # Github Actions
 
 To actually run our CI/CD pipeline, we will be using github actions. Github actions allow our project to utilize free compute space to build, and push our application to DockerHub; a container repository. This will allow us to quicky, and effectively deploy our application to container-based orchestration systems such as Kubernetes, Openshift, or Nomad. As seen below, is our current pipeline, and the steps that occur at each step of the process. 
