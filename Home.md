@@ -30,3 +30,5 @@ We all contributed equally to the documents.
 We equally contributed to the website development, documentation, and project management. To see specifics on what each group member did, see our GitHub issues.
 
 ## Milestone 3
+
+Each team member contributed to the root cause analyses and GQM's. Each team member helped brainstorm ways to implement permissions for different types of users so that the app development could be completed.
