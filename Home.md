@@ -1,7 +1,9 @@
+# Introduction
 ### Welcome to the Group 11's project Wiki! ###
 
 Here we will document our application, client/developer documents, and architectural diagrams!
 
+# Contact Info
 Our group members are:
 
 Haley Rutten 		: [haley.rutten@gmail.com](mailto:haley.rutten@gmail.com)
