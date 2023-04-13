@@ -32,3 +32,7 @@ We equally contributed to the website development, documentation, and project ma
 ## Milestone 3
 
 Each team member contributed to the root cause analyses and GQM's. Each team member helped brainstorm ways to implement permissions for different types of users so that the app development could be completed.
+
+## Milestone 4
+
+Each team member write either a change request form, or a section of the wiki. All updates to the app were divided among team members as follows: Daniel addressed the accessibility problems, Aleah created an 'About' page, Kali adjusted the home page navigation, Haley improved the UI and added the app icon to the window tab at the top of the browser, and Jacob acted as lead developer and helped the other team members with their changes.
